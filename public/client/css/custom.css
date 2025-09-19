@@ -1,0 +1,268 @@
+/* home page hero section */
+.dropdown-menu {
+    max-height: 280px;
+    overflow-y: auto;
+}
+
+/* profile img */
+.avatar-wrapper {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0d6efd; /* Bootstrap primary color */
+    color: #fff;
+    font-weight: 600;
+    font-size: 2.0rem;
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center; /* <-- ensures centering */
+    display: block;
+}
+
+/* hero section */
+
+
+/* service detail page */
+.service-show-card a  p {
+    font-size: 12px;
+    margin-bottom: 0;
+    margin-top: 5px;
+    color: #444749ae;
+}
+.service-show-card a:hover{
+    text-decoration: underline;
+    color: var(--bs-dark);
+}
+
+.service-left-box img{
+    width: 100%;
+    height: 400px;
+}
+.service-left-box h1{
+    font-size: 32px;
+}
+.service-left-box p{
+    font-size: 16px;
+}
+
+/* Uniform card styling */
+.uniform-card {
+    height: 150px;
+}
+
+.uniform-card-img {
+    width: 150px; 
+    height: 150px;
+}
+
+.uniform-card-content {
+    overflow: hidden;
+}
+.uniform-card-content .card-title {
+    overflow: hidden;
+}
+.uniform-card-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Limit to 2 lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    max-width: 100%;
+}
+
+@media (max-width: 575.98px) {
+    .card-title {
+        font-size: 14px;
+    }
+}
+
+/* login page */
+.auth-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.auth-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.auth-image {
+    background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(13, 110, 253, 0.8)), 
+                url('../img/hero-2.webp');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3rem;
+}
+.auth-form {
+    padding: 3rem;
+}
+.form-toggle {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+.form-toggle a {
+    color: var(--bs-primary);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+.social-login .btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 1.5rem 0;
+}
+.divider::before, .divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #dee2e6;
+}
+.divider-text {
+    padding: 0 1rem;
+    color: #6c757d;
+}
+
+/* Account Page */
+ .account-sidebar {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    height: 100%;
+}
+.account-sidebar .nav-link {
+    color: #495057;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    padding: 10px 15px;
+}
+.account-sidebar .nav-link.active {
+    background: var(--bs-primary);
+    color: white;
+}
+.account-sidebar .nav-link:hover:not(.active) {
+    background: #e9ecef;
+}
+.account-card {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+.account-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+.policy-badge {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+}
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.progress {
+    height: 8px;
+}
+.claim-status {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+.document-thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* cart model */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0);
+    z-index: 1000;
+    pointer-events: none;
+}
+    
+    .popup-container {
+    position: fixed;
+    top: 67%;
+    right: 20px;
+    transform: translateY(-50%);
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1001;
+    pointer-events: auto;
+}
+
+/* Bottom Navigation */
+.fixed-bottom {
+    z-index: 1020; /* Below dropdowns but above most content */
+}
+
+/* Active state for navigation items */
+.nav-bottom-item.active {
+    color: var(--bs-primary) !important;
+}
+
+.nav-bottom-item.active i {
+    color: var(--bs-primary) !important;
+}
+
+/* Badge positioning */
+.position-relative .badge {
+    transform: translate(30%, -30%) !important;
+    font-size: 0.6rem;
+    padding: 0.25em 0.4em;
+}
+
+@media (min-width: 1200px) {
+    .fs-4 {
+        font-size: 22px !important;
+    }
+}
